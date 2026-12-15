@@ -237,6 +237,8 @@
     display: flex;
     flex-direction: column;
     gap: 3px;
+    min-width: 0;
+    flex: 1;
 }
 
 .directorio-nombre {
@@ -282,17 +284,21 @@
     background-color: #e6f0fa;
     color: #003366;
     padding: 6px 14px;
-    border-radius: 20px;
+    border-radius: 14px;
     font-size: 0.82rem;
     font-weight: 500;
     border: 1px solid #cce2f5;
     line-height: 1.4;
     text-align: left;
+    max-width: 100%;
+    box-sizing: border-box;
+    word-break: break-word;
 }
 
 .directorio-badge i {
     font-size: 0.72rem;
     color: #0d6efd;
+    flex-shrink: 0;
 }
 
 .directorio-right {
@@ -312,6 +318,8 @@
     font-weight: 500;
     transition: all 0.2s ease;
     border: 1px solid #e2e8f0;
+    box-sizing: border-box;
+    max-width: 100%;
 }
 
 .directorio-email-btn:hover {
@@ -336,26 +344,39 @@
 
     .directorio-item {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: stretch;
         gap: 12px;
-        padding: 16px 20px;
+        padding: 18px 16px;
     }
 
     .directorio-left {
+        flex: none;
         width: 100%;
+        min-width: 0;
+        align-items: flex-start;
+        gap: 12px;
     }
 
     .directorio-badge-col {
+        flex: none;
         width: 100%;
     }
 
+    .directorio-badge {
+        width: 100%;
+        border-radius: 10px;
+        padding: 8px 12px;
+    }
+
     .directorio-right {
+        flex: none;
         width: 100%;
     }
 
     .directorio-email-btn {
         width: 100%;
         justify-content: center;
+        word-break: break-all;
     }
 }
 
