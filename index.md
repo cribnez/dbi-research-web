@@ -110,7 +110,7 @@ title: Inicio
 
         <div class="grid grid-investigadores">
 
-            {% for miembro in site.data.equipo.investigadores limit:2 %}
+            {% for miembro in site.data.equipo.investigadores limit:4 %}
 
             <div class="card card-member">
 
@@ -154,7 +154,7 @@ title: Inicio
 
         {% assign noticias_ordenadas = site.noticias | sort: "date" | reverse %}
 
-        {% for noticia in noticias_ordenadas limit:1 %}
+        {% for noticia in noticias_ordenadas limit:2 %}
 
         <div class="card-noticia">
 
